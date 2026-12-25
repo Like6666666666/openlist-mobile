@@ -19,9 +19,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = rootProject.file("keystore/openlist-mobile.jks")
-            storePassword = System.getenv("OPENLIST_KEYSTORE_PASSWORD") ?: "openlist"
+            storePassword = System.getenv("OPENLIST_KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() } ?: "openlist"
             keyAlias = "openlist"
-            keyPassword = System.getenv("OPENLIST_KEY_PASSWORD") ?: "openlist"
+            keyPassword = System.getenv("OPENLIST_KEY_PASSWORD")?.takeIf { it.isNotBlank() } ?: "openlist"
         }
     }
 
