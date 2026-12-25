@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_search" android:icon="@drawable/ic_search" android:title="搜索" app:showAsAction="always" />
+    <item android:id="@+id/action_sort" android:title="排序方式" app:showAsAction="never" />
+    <item android:id="@+id/action_refresh" android:title="刷新" app:showAsAction="never" />
+    <item android:id="@+id/action_new_folder" android:title="新建文件夹" app:showAsAction="never" />
+    <item android:id="@+id/action_upload" android:title="上传文件" app:showAsAction="never" />
+    <item android:id="@+id/action_webdav" android:title="WebDAV 地址" app:showAsAction="never" />
+    <item android:id="@+id/action_switch_server" android:title="切换服务器" app:showAsAction="never" />
+    <item android:id="@+id/action_transfers" android:title="传输列表" app:showAsAction="never" />
+</menu>

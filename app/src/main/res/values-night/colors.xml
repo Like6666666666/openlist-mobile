@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#60A5FA</color>
+    <color name="onPrimary">#0B1220</color>
+    <color name="primaryContainer">#1E3A8A</color>
+    <color name="onPrimaryContainer">#DBEAFE</color>
+    <color name="secondary">#38BDF8</color>
+    <color name="onSecondary">#082F49</color>
+    <color name="secondaryContainer">#0C4A6E</color>
+    <color name="onSecondaryContainer">#E0F2FE</color>
+    <color name="background">#0B1220</color>
+    <color name="surface">#111C2E</color>
+    <color name="surfaceVariant">#1B2638</color>
+    <color name="onSurface">#E2E8F0</color>
+    <color name="onSurfaceVariant">#94A3B8</color>
+    <color name="outline">#334155</color>
+    <color name="error">#F87171</color>
+    <color name="onError">#450A0A</color>
+    <color name="ic_launcher_bg">#1D4ED8</color>
+</resources>

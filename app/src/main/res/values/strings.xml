@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenList 手机端</string>
+    <string name="transfer_channel_name">文件传输</string>
+    <string name="transfer_channel_desc">上传与下载进度通知</string>
+</resources>
